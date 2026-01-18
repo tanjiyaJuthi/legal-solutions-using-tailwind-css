@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+
+
+:root {
+  --font-hero: "EB Garamond", serif;
+  --font-main: "Poppins", sans-serif;
+  font-size: 16px;
+  --primary-color: #B68C5A;
+  --dark-01: #414040;
+  --dark-02: #414040;
+  --dark-03: #707070;
+  --dark-04: #A0A0A0;
+  --dark-05: #CFCFCF;
+  --dark-07: #F3F3F3;
+}
+
